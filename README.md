@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Monika 👋
 
-<!--
-**monika-cybersec/monika-cybersec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **SOC Analyst** building hands-on skills in **security operations, AI security and AI agent security**.
+M.Tech in Digital Communication Networks, based in Bengaluru.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🔍 SOC analyst practice: log analysis, packet analysis, alert triage, detection queries
+- 🤖 AI security: OWASP LLM Top 10, prompt injection, threat modeling
+- 🛡️ AI agent security: tool misuse, permissions, secure agent design
+- 🧪 Building a SOC-focused AI agent (in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My repositories
+| Repo | What's inside |
+|---|---|
+| soc-analyst-portfolio | Lab write-ups, investigations, detections, playbooks |
+| ai-security-notes | OWASP LLM Top 10, prompt injection labs, threat models |
+| ai-agent-security | Agent risks, secure design, experiments |
+
+## Learning with
+TryHackMe · CyberDefenders · Wireshark · Splunk · Microsoft Sentinel · Wazuh
+
+*All work here is done in legal, safe lab environments.*
